@@ -2,18 +2,18 @@
 
 **AI Research Engineer**
 
-I work on developing and evaluating machine learning systems, with a focus on large language models, multimodal learning, and efficient AI.
+I develop and evaluate machine learning systems, with a focus on large language models, multimodal learning, and computational efficiency.
 
-My work covers the full research lifecycle—from reading papers and designing experiments to implementing models, analyzing results, and building practical systems.
+My work spans literature review, experimental design, model implementation, empirical evaluation, and practical deployment.
 
-## Areas of Focus
+### Research interests
 
-* Large Language Models
-* Multimodal Learning
-* Model Evaluation and Optimization
-* Efficient Training and Inference
-* Research Engineering and Experimentation
+Language models and reasoning · Multimodal learning · Model evaluation · Efficient training and inference · Reproducible experimentation
 
-## Current Interests
+### Research projects
 
-I am particularly interested in model reasoning, efficient training and inference, and turning research ideas into reliable implementations.
+**[XAI-IDS](https://github.com/VietHann/xai-ids)** — Explainable AI for network intrusion detection and alert interpretation.
+
+### Engineering activity
+
+![Public repository analytics and language distribution](assets/analytics.svg)

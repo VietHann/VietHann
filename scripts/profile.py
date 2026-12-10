@@ -35,11 +35,11 @@ from math import pi
 colors = ["#8bbcff", "#73d8ce", "#b8a4f5", "#e4b78b", "#7e96b8", "#53657d"]
 parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-label="Viet Le engineering portfolio">',
 '<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182b45"/><stop offset="1" stop-color="#0b1220"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#94b8e9" stroke-opacity=".10"/></pattern><clipPath id="hero"><rect x="1" y="1" width="798" height="136" rx="16"/></clipPath></defs>',
-'<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#eef4ff}.muted{fill:#9cacc3}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:600;fill:#9ebde4}.panel{fill:#101b2b;stroke:#293950}.metric{font-size:39px;font-weight:600}</style>',
-'<rect x="1" y="1" width="798" height="136" rx="16" fill="url(#bg)" stroke="#354b68"/><g clip-path="url(#hero)"><rect x="480" width="320" height="137" fill="url(#grid)"/>']
+'<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#eef4ff}.muted{fill:#9cacc3}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:600;fill:#9ebde4}.panel{fill:#101b2b;stroke:#293950}.metric{font-size:39px;font-weight:600} .orbit{transform-origin:670px 69px;animation:orbit 24s linear infinite}.core{animation:pulse 3s ease-in-out infinite;transform-origin:670px 69px}.segment{animation:reveal 1.8s ease-out both}.metric{animation:rise .9s ease-out both}@keyframes orbit{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.45;transform:scale(1.7)}}@keyframes reveal{from{opacity:0;stroke-width:2}to{opacity:1;stroke-width:18}}@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>',
+'<rect x="1" y="1" width="798" height="136" rx="16" fill="url(#bg)" stroke="#354b68"/><g clip-path="url(#hero)"><rect x="480" width="320" height="137" fill="url(#grid)"/><g class="orbit">']
 for i in range(9):
     parts.append(f'<ellipse cx="670" cy="69" rx="{25+i*10}" ry="{12+i*5}" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="{.12+i*.025}"/>')
-parts.extend(['<circle cx="670" cy="69" r="4" fill="#b5d8ff"/>','</g><text x="28" y="31" class="eyebrow">RESEARCH ENGINEERING / GITHUB</text><text x="28" y="78" font-size="39" font-weight="600">Engineering footprint</text><text x="30" y="108" class="muted" font-size="13">Public code, experimentation and collaboration</text>',
+parts.extend(['</g><circle class="core" cx="670" cy="69" r="4" fill="#b5d8ff"/>','</g><text x="28" y="31" class="eyebrow">RESEARCH ENGINEERING / GITHUB</text><text x="28" y="78" font-size="39" font-weight="600">Engineering footprint</text><text x="30" y="108" class="muted" font-size="13">Public code, experimentation and collaboration</text>',
 '<rect class="panel" x="1" y="149" width="254" height="320" rx="15"/><rect class="panel" x="267" y="149" width="532" height="320" rx="15"/>',
 '<text x="25" y="180" class="eyebrow">01 / ACTIVITY</text>'])
 for i,(value,label) in enumerate([(len(repos),"Owned repositories"),(commits,"Indexed commits"),(prs,"Pull requests")]):
@@ -52,7 +52,7 @@ circ = 2*pi*77
 offset = 0
 for i,(name,count) in enumerate(items):
     length = circ*count/total
-    parts.append(f'<circle cx="393" cy="306" r="77" fill="none" stroke="{colors[i]}" stroke-width="18" stroke-dasharray="{max(0,length-2):.3f} {circ-max(0,length-2):.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 393 306)"/>')
+    parts.append(f'<circle class="segment" style="animation-delay:{i*.12}s" cx="393" cy="306" r="77" fill="none" stroke="{colors[i]}" stroke-width="18" stroke-dasharray="{max(0,length-2):.3f} {circ-max(0,length-2):.3f}" stroke-dashoffset="{-offset:.3f}" transform="rotate(-90 393 306)"/>')
     offset += length
     y = 222+i*34
     parts.append(f'<rect x="500" y="{y-9}" width="9" height="9" rx="2" fill="{colors[i]}"/><text x="519" y="{y}" font-size="12">{escape(name)}</text><text x="775" y="{y}" text-anchor="end" font-size="13" font-weight="600">{100*count/total:.1f}%</text>')

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="288" viewBox="0 0 680 288" role="img" aria-label="Public GitHub activity and language distribution">
+<style>text{font-family:system-ui,sans-serif;fill:#24292f;font-size:13px}.muted{fill:#57606a}.bar{fill:#64748b}.track{fill:#e5e7eb}@media(prefers-color-scheme:dark){text{fill:#e6edf3}.muted{fill:#8b949e}.track{fill:#30363d}.bar{fill:#94a3b8}}</style>
+<text x="0" y="20" font-weight="600">35 repositories · 481 indexed commits · 7 pull requests</text>
+<text x="0" y="55" font-weight="600">Languages by source bytes</text>
+<text x="0" y="82">Python</text><rect class="track" x="180" y="72" width="400" height="7" rx="3"/><rect class="bar" x="180" y="72" width="165.76" height="7" rx="3"/><text class="muted" x="670" y="82" text-anchor="end">41.4%</text>
+<text x="0" y="110">TypeScript</text><rect class="track" x="180" y="100" width="400" height="7" rx="3"/><rect class="bar" x="180" y="100" width="92.21" height="7" rx="3"/><text class="muted" x="670" y="110" text-anchor="end">23.1%</text>
+<text x="0" y="138">Jupyter Notebook</text><rect class="track" x="180" y="128" width="400" height="7" rx="3"/><rect class="bar" x="180" y="128" width="64.75" height="7" rx="3"/><text class="muted" x="670" y="138" text-anchor="end">16.2%</text>
+<text x="0" y="166">HTML</text><rect class="track" x="180" y="156" width="400" height="7" rx="3"/><rect class="bar" x="180" y="156" width="23.40" height="7" rx="3"/><text class="muted" x="670" y="166" text-anchor="end">5.8%</text>
+<text x="0" y="194">C#</text><rect class="track" x="180" y="184" width="400" height="7" rx="3"/><rect class="bar" x="180" y="184" width="18.71" height="7" rx="3"/><text class="muted" x="670" y="194" text-anchor="end">4.7%</text>
+<text x="0" y="222">Other</text><rect class="track" x="180" y="212" width="400" height="7" rx="3"/><rect class="bar" x="180" y="212" width="35.18" height="7" rx="3"/><text class="muted" x="670" y="222" text-anchor="end">8.8%</text>
+<text class="muted" x="0" y="280">Public data · owned non-fork repositories · indexed public activity</text></svg>

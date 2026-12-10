@@ -1,25 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="290" viewBox="0 0 760 290" role="img" aria-label="Repository analytics">
-<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#182b40}.muted{fill:#65758a}.panel{fill:#f8fafc;stroke:#dce3eb}.rule{stroke:#dce3eb}@media(prefers-color-scheme:dark){text{fill:#e5edf6}.muted{fill:#9baec3}.panel{fill:#111c2b;stroke:#29394d}.rule{stroke:#29394d}}</style>
-<rect class="panel" x="1" y="1" width="758" height="288" rx="12"/>
-<text x="28" y="31" class="muted" font-size="10" font-weight="600" letter-spacing="2">ENGINEERING / PUBLIC ACTIVITY</text>
-<text x="28" y="82" font-size="36" font-weight="600">35</text><text class="muted" x="28" y="104" font-size="12">Repositories</text>
-<text x="280" y="82" font-size="36" font-weight="600">482</text><text class="muted" x="280" y="104" font-size="12">Indexed commits</text>
-<text x="532" y="82" font-size="36" font-weight="600">7</text><text class="muted" x="532" y="104" font-size="12">Pull requests</text>
-<path class="rule" d="M28 126H732"/>
-<text x="28" y="153" font-size="14" font-weight="600">Language distribution</text>
-<text x="732" y="153" class="muted" font-size="11" text-anchor="end">By source bytes</text>
-<defs><clipPath id="bar"><rect x="28" y="168" width="704" height="12" rx="6"/></clipPath></defs><g clip-path="url(#bar)">
-<rect x="28.000" y="168" width="291.730" height="12" fill="#557fae"/>
-<rect x="319.730" y="168" width="162.288" height="12" fill="#4f9a99"/>
-<rect x="482.019" y="168" width="113.959" height="12" fill="#d69a63"/>
-<rect x="595.978" y="168" width="41.179" height="12" fill="#b97778"/>
-<rect x="637.156" y="168" width="32.928" height="12" fill="#8e85b6"/>
-<rect x="670.084" y="168" width="61.916" height="12" fill="#9ca3af"/>
-</g>
-<circle cx="32" cy="203" r="4" fill="#557fae"/><text x="44" y="207" font-size="12">Python</text><text x="224" y="207" class="muted" text-anchor="end" font-size="12">41.4%</text>
-<circle cx="284" cy="203" r="4" fill="#4f9a99"/><text x="296" y="207" font-size="12">TypeScript</text><text x="476" y="207" class="muted" text-anchor="end" font-size="12">23.1%</text>
-<circle cx="536" cy="203" r="4" fill="#d69a63"/><text x="548" y="207" font-size="12">Jupyter Notebook</text><text x="728" y="207" class="muted" text-anchor="end" font-size="12">16.2%</text>
-<circle cx="32" cy="230" r="4" fill="#b97778"/><text x="44" y="234" font-size="12">HTML</text><text x="224" y="234" class="muted" text-anchor="end" font-size="12">5.8%</text>
-<circle cx="284" cy="230" r="4" fill="#8e85b6"/><text x="296" y="234" font-size="12">C#</text><text x="476" y="234" class="muted" text-anchor="end" font-size="12">4.7%</text>
-<circle cx="536" cy="230" r="4" fill="#9ca3af"/><text x="548" y="234" font-size="12">Other</text><text x="728" y="234" class="muted" text-anchor="end" font-size="12">8.8%</text>
-<text class="muted" x="28" y="269" font-size="10">Owned public repositories, excluding forks · GitHub search-indexed activity</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-label="Viet Le engineering portfolio">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#182b45"/><stop offset="1" stop-color="#0b1220"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#94b8e9" stroke-opacity=".10"/></pattern><clipPath id="hero"><rect x="1" y="1" width="798" height="136" rx="16"/></clipPath></defs>
+<style>text{font-family:system-ui,-apple-system,sans-serif;fill:#eef4ff}.muted{fill:#9cacc3}.eyebrow{font-size:10px;letter-spacing:2px;font-weight:600;fill:#9ebde4}.panel{fill:#101b2b;stroke:#293950}.metric{font-size:39px;font-weight:600}</style>
+<rect x="1" y="1" width="798" height="136" rx="16" fill="url(#bg)" stroke="#354b68"/><g clip-path="url(#hero)"><rect x="480" width="320" height="137" fill="url(#grid)"/>
+<ellipse cx="670" cy="69" rx="25" ry="12" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.12"/>
+<ellipse cx="670" cy="69" rx="35" ry="17" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.145"/>
+<ellipse cx="670" cy="69" rx="45" ry="22" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.16999999999999998"/>
+<ellipse cx="670" cy="69" rx="55" ry="27" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.195"/>
+<ellipse cx="670" cy="69" rx="65" ry="32" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.22"/>
+<ellipse cx="670" cy="69" rx="75" ry="37" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.245"/>
+<ellipse cx="670" cy="69" rx="85" ry="42" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.27"/>
+<ellipse cx="670" cy="69" rx="95" ry="47" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.29500000000000004"/>
+<ellipse cx="670" cy="69" rx="105" ry="52" transform="rotate(-32 670 69)" fill="none" stroke="#8bbcff" stroke-opacity="0.32"/>
+<circle cx="670" cy="69" r="4" fill="#b5d8ff"/>
+</g><text x="28" y="31" class="eyebrow">RESEARCH ENGINEERING / GITHUB</text><text x="28" y="78" font-size="39" font-weight="600">Engineering footprint</text><text x="30" y="108" class="muted" font-size="13">Public code, experimentation and collaboration</text>
+<rect class="panel" x="1" y="149" width="254" height="320" rx="15"/><rect class="panel" x="267" y="149" width="532" height="320" rx="15"/>
+<text x="25" y="180" class="eyebrow">01 / ACTIVITY</text>
+<text x="25" y="229" class="metric">35</text><text x="27" y="250" class="muted" font-size="12">Owned repositories</text>
+<path d="M25 264H230" stroke="#293950"/>
+<text x="25" y="317" class="metric">483</text><text x="27" y="338" class="muted" font-size="12">Indexed commits</text>
+<path d="M25 352H230" stroke="#293950"/>
+<text x="25" y="405" class="metric">7</text><text x="27" y="426" class="muted" font-size="12">Pull requests</text>
+<text x="291" y="180" class="eyebrow">02 / LANGUAGE COMPOSITION</text>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#26364b" stroke-width="18"/>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#8bbcff" stroke-width="18" stroke-dasharray="198.484 285.321" stroke-dashoffset="0.000" transform="rotate(-90 393 306)"/>
+<rect x="500" y="213" width="9" height="9" rx="2" fill="#8bbcff"/><text x="519" y="222" font-size="12">Python</text><text x="775" y="222" text-anchor="end" font-size="13" font-weight="600">41.4%</text>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#73d8ce" stroke-width="18" stroke-dasharray="109.528 374.277" stroke-dashoffset="-200.484" transform="rotate(-90 393 306)"/>
+<rect x="500" y="247" width="9" height="9" rx="2" fill="#73d8ce"/><text x="519" y="256" font-size="12">TypeScript</text><text x="775" y="256" text-anchor="end" font-size="13" font-weight="600">23.1%</text>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#b8a4f5" stroke-width="18" stroke-dasharray="76.315 407.490" stroke-dashoffset="-312.012" transform="rotate(-90 393 306)"/>
+<rect x="500" y="281" width="9" height="9" rx="2" fill="#b8a4f5"/><text x="519" y="290" font-size="12">Jupyter Notebook</text><text x="775" y="290" text-anchor="end" font-size="13" font-weight="600">16.2%</text>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#e4b78b" stroke-width="18" stroke-dasharray="26.299 457.506" stroke-dashoffset="-390.328" transform="rotate(-90 393 306)"/>
+<rect x="500" y="315" width="9" height="9" rx="2" fill="#e4b78b"/><text x="519" y="324" font-size="12">HTML</text><text x="775" y="324" text-anchor="end" font-size="13" font-weight="600">5.8%</text>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#7e96b8" stroke-width="18" stroke-dasharray="20.629 463.177" stroke-dashoffset="-418.627" transform="rotate(-90 393 306)"/>
+<rect x="500" y="349" width="9" height="9" rx="2" fill="#7e96b8"/><text x="519" y="358" font-size="12">C#</text><text x="775" y="358" text-anchor="end" font-size="13" font-weight="600">4.7%</text>
+<circle cx="393" cy="306" r="77" fill="none" stroke="#53657d" stroke-width="18" stroke-dasharray="40.550 443.255" stroke-dashoffset="-441.255" transform="rotate(-90 393 306)"/>
+<rect x="500" y="383" width="9" height="9" rx="2" fill="#53657d"/><text x="519" y="392" font-size="12">Other</text><text x="775" y="392" text-anchor="end" font-size="13" font-weight="600">8.8%</text>
+<text x="393" y="304" text-anchor="middle" font-size="32" font-weight="600">16</text><text x="393" y="325" text-anchor="middle" class="muted" font-size="11">languages</text>
+<path d="M291 431H775" stroke="#293950"/><text x="291" y="451" class="muted" font-size="10">Source bytes · public non-fork repositories · indexed activity</text></svg>

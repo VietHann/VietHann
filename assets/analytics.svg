@@ -36,7 +36,7 @@
 <path d="M30 148H770 M30 244H770" stroke="#343940"/>
 <text x="30" y="200" font-size="36" font-weight="500" letter-spacing="-1">35</text><text x="31" y="222" font-size="12" class="muted">Repositories</text>
 <path d="M255 166V226" stroke="#343940"/>
-<text x="282" y="200" font-size="36" font-weight="500" letter-spacing="-1">486</text><text x="283" y="222" font-size="12" class="muted">Indexed commits</text>
+<text x="282" y="200" font-size="36" font-weight="500" letter-spacing="-1">487</text><text x="283" y="222" font-size="12" class="muted">Indexed commits</text>
 <path d="M507 166V226" stroke="#343940"/>
 <text x="534" y="200" font-size="36" font-weight="500" letter-spacing="-1">7</text><text x="535" y="222" font-size="12" class="muted">Pull requests</text>
 <text x="30" y="274" class="small muted">LANGUAGE COMPOSITION</text><text x="770" y="274" text-anchor="end" font-size="11" class="muted">Source bytes</text>

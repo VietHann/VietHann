@@ -36,20 +36,20 @@
 <path d="M30 148H770 M30 244H770" stroke="#343940"/>
 <text x="30" y="200" font-size="36" font-weight="500" letter-spacing="-1">36</text><text x="31" y="222" font-size="12" class="muted">Repositories</text>
 <path d="M255 166V226" stroke="#343940"/>
-<text x="282" y="200" font-size="36" font-weight="500" letter-spacing="-1">501</text><text x="283" y="222" font-size="12" class="muted">Indexed commits</text>
+<text x="282" y="200" font-size="36" font-weight="500" letter-spacing="-1">503</text><text x="283" y="222" font-size="12" class="muted">Indexed commits</text>
 <path d="M507 166V226" stroke="#343940"/>
 <text x="534" y="200" font-size="36" font-weight="500" letter-spacing="-1">7</text><text x="535" y="222" font-size="12" class="muted">Pull requests</text>
 <text x="30" y="274" class="small muted">LANGUAGE COMPOSITION</text><text x="770" y="274" text-anchor="end" font-size="11" class="muted">Source bytes</text>
-<rect class="arc" style="animation-delay:0.0s" x="30.00" y="291" width="313.53" height="15" fill="#e5e7eb"/>
-<rect x="30" y="325" width="8" height="8" fill="#e5e7eb"/><text x="46" y="333" font-size="12">Python</text><text x="250" y="333" font-size="12" text-anchor="end" class="muted">42.6%</text>
-<rect class="arc" style="animation-delay:0.12s" x="345.53" y="291" width="165.03" height="15" fill="#a6b9cf"/>
+<rect class="arc" style="animation-delay:0.0s" x="30.00" y="291" width="313.85" height="15" fill="#e5e7eb"/>
+<rect x="30" y="325" width="8" height="8" fill="#e5e7eb"/><text x="46" y="333" font-size="12">Python</text><text x="250" y="333" font-size="12" text-anchor="end" class="muted">42.7%</text>
+<rect class="arc" style="animation-delay:0.12s" x="345.85" y="291" width="164.90" height="15" fill="#a6b9cf"/>
 <rect x="282" y="325" width="8" height="8" fill="#a6b9cf"/><text x="298" y="333" font-size="12">TypeScript</text><text x="502" y="333" font-size="12" text-anchor="end" class="muted">22.6%</text>
-<rect class="arc" style="animation-delay:0.24s" x="512.55" y="291" width="115.29" height="15" fill="#7c95b2"/>
+<rect class="arc" style="animation-delay:0.24s" x="512.75" y="291" width="115.20" height="15" fill="#7c95b2"/>
 <rect x="534" y="325" width="8" height="8" fill="#7c95b2"/><text x="550" y="333" font-size="12">Jupyter Notebook</text><text x="754" y="333" font-size="12" text-anchor="end" class="muted">15.8%</text>
-<rect class="arc" style="animation-delay:0.36s" x="629.84" y="291" width="40.38" height="15" fill="#b9a995"/>
+<rect class="arc" style="animation-delay:0.36s" x="629.95" y="291" width="40.35" height="15" fill="#b9a995"/>
 <rect x="30" y="350" width="8" height="8" fill="#b9a995"/><text x="46" y="358" font-size="12">HTML</text><text x="250" y="358" font-size="12" text-anchor="end" class="muted">5.7%</text>
-<rect class="arc" style="animation-delay:0.48s" x="672.22" y="291" width="31.89" height="15" fill="#69798c"/>
+<rect class="arc" style="animation-delay:0.48s" x="672.29" y="291" width="31.86" height="15" fill="#69798c"/>
 <rect x="282" y="350" width="8" height="8" fill="#69798c"/><text x="298" y="358" font-size="12">C#</text><text x="502" y="358" font-size="12" text-anchor="end" class="muted">4.6%</text>
-<rect class="arc" style="animation-delay:0.6s" x="706.11" y="291" width="61.89" height="15" fill="#465363"/>
+<rect class="arc" style="animation-delay:0.6s" x="706.16" y="291" width="61.84" height="15" fill="#465363"/>
 <rect x="534" y="350" width="8" height="8" fill="#465363"/><text x="550" y="358" font-size="12">Other</text><text x="754" y="358" font-size="12" text-anchor="end" class="muted">8.6%</text>
 <path d="M30 378H770" stroke="#343940"/><text x="30" y="397" font-size="10" class="muted">Public non-fork repositories / GitHub search-indexed activity</text></svg>
